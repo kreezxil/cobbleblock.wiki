@@ -1,6 +1,6 @@
 MultiMC, ie MMC, will import a twitch pack, you can get that directly from  
 the project page at  
-[https://minecraft.curseforge.com/projects/world-of-dragons/files](https://minecraft.curseforge.com/projects/world-of-dragons/files)
+https://minecraft.curseforge.com/projects/kreezcraft-presents-cobbleblock/files
 
 Then open MMC and click on Add Instance.  
 [![](https://camo.githubusercontent.com/e259c0cc25a737b9eaabc0677ef2cce3bef0bb5c/68747470733a2f2f692e696d6775722e636f6d2f56366e583837552e706e67)](/linkout?remoteUrl=https%253a%252f%252fcamo.githubusercontent.com%252fe259c0cc25a737b9eaabc0677ef2cce3bef0bb5c%252f68747470733a2f2f692e696d6775722e636f6d2f56366e583837552e706e67)
