@@ -1,0 +1,1 @@
+The configs for our mods can be found in <https://github.com/kreezxil/cobbleblock/tree/master/config>. If you find a discrepency or something that needs attention or discussion please use <https://github.com/kreezxil/cobbleblock/issues>.
