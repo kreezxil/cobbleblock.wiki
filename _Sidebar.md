@@ -1,0 +1,5 @@
+[[Welcome|Home]]
+* [[Configs]]
+* [[Mods]]
+* [[Quests]]
+* [[Server Install]]
