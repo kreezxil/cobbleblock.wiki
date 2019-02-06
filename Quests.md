@@ -1,0 +1,3 @@
+The quest system simply provides a way to help immerse you into the pack. You do not need it to advance in the pack and completing all of the quests do not mean you have beaten the pack. Conditions for winning are that you have done everything you wanted to do in the pack, or the pack has caused you boredom.
+
+However, if you feel that you have beaten the pack, I welcome and value your input via https://github.com/kreezxil/cobbleblock/issues to help improve it. Join my Discord found via my [[website|https://kreezcraft.com]] and any of many of assets and become active in it, you might just find yourself in a position of authority and change.
