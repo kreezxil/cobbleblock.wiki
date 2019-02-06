@@ -1,5 +1,5 @@
 # Before we start. 
-You must be using the Twitch application and you can get this from  [https://app.twitch.tv/download]
+You must be using the Twitch application and you can get this from  <https://app.twitch.tv/download>.
 
 ## Installing a Twitch App Modpack
 
