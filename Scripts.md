@@ -1,0 +1,1 @@
+As with the [[configs]] you can find our scripts at https://github.com/kreezxil/cobbleblock/tree/master/scripts and just as before to talk about those scripts, report an issue, suggest a modification please use <https://github.com/kreezxil/cobbleblock/issues>.
