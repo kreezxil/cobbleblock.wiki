@@ -1,5 +1,12 @@
-[[Welcome|Home]]
+# [[Welcome|Home]]
 * [[Configs]]
 * [[Mods]]
 * [[Quests]]
-* [[Server Install]]
+
+# Installing
+## Servers
+* [[Custom|Server Install]]
+* [[Managed|Managed Install]]
+## Clients
+* [[Twitch]]
+* [[MultiMC]]
