@@ -1,7 +1,8 @@
 # [[Welcome|Home]]
-* [[Configs]]
-* [[Mods]]
 * [[Quests]]
+* [[Mods]]
+* [[Configs]]
+* [[Scripts]]
 
 # Installing
 ## Servers
