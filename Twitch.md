@@ -23,6 +23,6 @@ In the search box, type " **cobbleblock** "![](https://gyazo.com/d8c2c8ed115fd
 
 ![](https://gyazo.com/d8c2c8ed115fd582b1ace89c843a777d.png)
 
-Then click the "Kreezcraft Presents Cobbleblock" icon to install the package. ![](https://www.kreezcraft.com/wp-content/uploads/2019/02/install-cobbleblock.png)![](https://www.kreezcraft.com/wp-content/uploads/2019/02/install-cobbleblock.png)
+Then click the "Kreezcraft Presents Cobbleblock" icon to install the package. ![](https://www.kreezcraft.com/wp-content/uploads/2019/02/install-cobbleblock.png)
 
 Once the package is installed, click it to play. <span>If this is the first time you have installed any Minecraft package via TwitchApp, when the launcher appears, close it and click the package icon again, this second time will install the Forge code that actually allows the package to run. </span>From here, any packages you install will work directly from the box.
