@@ -1,5 +1,5 @@
 # Before we start. 
-You must be using the Twitch application and you can get this from  [https://app.twitch.tv/download](https://minecraft.curseforge.com/projects/world-of-dragons/pages/wiki/installing-the-pack-portuguese)
+You must be using the Twitch application and you can get this from  [https://app.twitch.tv/download]
 
 ## Installing a Twitch App Modpack
 
@@ -19,10 +19,10 @@ Because of a bug in TwitchApp, nothing will be listed by default and the message
 
 ![](https://gyazo.com/f1a1530e88dac5fda9fd941608c8d320.png)
 
-In the search box, type " **World of Dragons** "![](https://gyazo.com/d8c2c8ed115fd582b1ace89c843a777d)
+In the search box, type " **cobbleblock** "![](https://gyazo.com/d8c2c8ed115fd582b1ace89c843a777d)
 
 ![](https://gyazo.com/d8c2c8ed115fd582b1ace89c843a777d.png)
 
-Then click the "World of Dragons" icon to install the package. ![](https://gyazo.com/e2921475dc536982cf8b2e28d6e67f52)![](https://gyazo.com/e2921475dc536982cf8b2e28d6e67f52.png)
+Then click the "Kreezcraft Presents Cobbleblock" icon to install the package. ![](https://www.kreezcraft.com/wp-content/uploads/2019/02/install-cobbleblock.png)![](https://www.kreezcraft.com/wp-content/uploads/2019/02/install-cobbleblock.png)
 
 Once the package is installed, click it to play. <span>If this is the first time you have installed any Minecraft package via TwitchApp, when the launcher appears, close it and click the package icon again, this second time will install the Forge code that actually allows the package to run. </span>From here, any packages you install will work directly from the box.
