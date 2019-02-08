@@ -175,7 +175,7 @@ These mods are currently in the pack. As mods are removed the entries below will
 1. [[rftools|https://github.com/McJtyMods/RFTools/wiki]]
 1. [[rftools control|http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-mods/2742079-rftools-control-advanced-visual-automation-system]]
 1. [[rftools dimensions|http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-mods/2229562-rftools-dimension-builder-teleportation-crafter]]
-1. [[rftools power|https://minecraft.curseforge.com/projects/rftools-power-oc-integration/files/2574802/download]]
+1. [[rftools power oc integration|https://minecraft.curseforge.com/projects/rftools-power-oc-integration/files/2574802/download]]
 1. [[roost|https://minecraft.curseforge.com/projects/roost]]
 1. [[simpleharvest|https://minecraft.curseforge.com/projects/simpleharvest]]
 1. [[simply light|https://minecraft.curseforge.com/projects/simply-light]]
