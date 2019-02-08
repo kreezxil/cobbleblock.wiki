@@ -26,7 +26,7 @@ These mods are currently in the pack. As mods are removed the entries below will
 - [[mysticallib|https://minecraft.curseforge.com/projects/mysticallib]]
 - [[nevoka core|https://minecraft.curseforge.com/projects/nevoka-core]]
 - [[openmodslib|https://minecraft.curseforge.com/projects/openmodslib]]
-- [[p455w0rd's library||https://minecraft.curseforge.com/projects/p455w0rds-library]]
+- [[p455w0rd's library|https://minecraft.curseforge.com/projects/p455w0rds-library]]
 - [[placebo|https://minecraft.curseforge.com/projects/placebo]]
 
 ## Client
