@@ -146,7 +146,7 @@ These mods are currently in the pack. As mods are removed the entries below will
 1. [[mputils|https://minecraft.curseforge.com/projects/mputils]]
 1. [[mystical agradditions|https://minecraft.curseforge.com/projects/mystical-agradditions]]
 1. [[mystical agriculture|https://minecraft.curseforge.com/projects/mystical-agriculture]]
-1. [[no mob spawning on trees]]
+1. [[no mob spawning on trees|https://minecraft.curseforge.com/projects/no-mob-spawning-on-trees]]
 1. [[no recipe book|https://minecraft.curseforge.com/projects/no-recipe-book]]
 1. [[openblocks|https://minecraft.curseforge.com/projects/openblocks]]
 1. [[opencomputers drivers for tinkers construct|https://minecraft.curseforge.com/projects/opencomputers-drivers-for-tinkers-construct]]
